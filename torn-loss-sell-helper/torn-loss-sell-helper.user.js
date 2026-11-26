@@ -1,8 +1,10 @@
 // ==UserScript==
 // @name         Torn Loss Sell Helper
 // @namespace    torn.loss.sell.helper
-// @version      1.1.0
+// @version      1.1.1
 // @description  Attack page: one-tap Small First Aid Kit + page refresh buttons, plus a Pillow guard that warns and blocks Start Fight if your melee slot is not a Pillow (TornPDA friendly)
+// @downloadURL  https://raw.githubusercontent.com/pandaucreator/tornpda-scripts-and-browser/main/torn-loss-sell-helper/torn-loss-sell-helper.user.js
+// @updateURL    https://raw.githubusercontent.com/pandaucreator/tornpda-scripts-and-browser/main/torn-loss-sell-helper/torn-loss-sell-helper.user.js
 // @match        https://www.torn.com/loader.php?sid=attack*
 // @run-at       document-idle
 // @grant        none

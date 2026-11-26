@@ -13,7 +13,7 @@ The text based browser game torn(.com) gameplay script to help enhance gameplay 
 | [torn-loss-selling-calculator](torn-loss-selling-calculator/torn-loss-selling-calculator.html) | 1.0 | Interactive calculator (open the HTML file in a browser): profit per loss, order and day when selling losses, comparing Xanax, point refills, energy cans and first aid kits. |
 | [torn-recent-attack-check](torn-recent-attack-check/torn-recent-attack-check.user.js) | 2.1.0 | Shows whether a player was attacked in the last 16h (by you or others, via defend-stat deltas). Profile and attack pages. |
 | [torn-faction-armory-tracker](torn-faction-armory-tracker/torn-faction-armory-tracker.user.js) | 1.0.0 | Searches the faction armory log for your name: items taken (loaned/used), returned, and still outstanding, with item filter and raw-log view. Factions page. Read-only. |
-| [torn-loss-sell-helper](torn-loss-sell-helper/torn-loss-sell-helper.user.js) | 1.1.0 | Attack page: floating one-tap Small First Aid Kit button and refresh button for faster loss selling, plus a Pillow guard (red banner and Start Fight confirm if melee is not a Pillow). |
+| [torn-loss-sell-helper](torn-loss-sell-helper/torn-loss-sell-helper.user.js) | 1.1.1 | Attack page: floating one-tap Small First Aid Kit button and refresh button for faster loss selling, plus a Pillow guard (red banner and Start Fight confirm if melee is not a Pillow). |
 
 All work in Torn PDA and Tampermonkey. In PDA the key placeholder `###PDA-APIKEY###` is filled in automatically.
 
